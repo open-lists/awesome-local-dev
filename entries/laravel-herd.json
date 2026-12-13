@@ -1,0 +1,18 @@
+{
+  "name": "Laravel Herd",
+  "url": "https://herd.laravel.com",
+  "description": "Desktop app for macOS and Windows that ships PHP, Nginx and Node.js as native binaries and serves Laravel and other PHP sites from parked folders.",
+  "kind": "software",
+  "section": "desktop-stacks",
+  "tags": [
+    "local-development",
+    "php",
+    "laravel",
+    "nginx"
+  ],
+  "license": "proprietary",
+  "platforms": [
+    "macos",
+    "windows"
+  ]
+}

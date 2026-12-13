@@ -1,0 +1,21 @@
+{
+  "name": "mise",
+  "url": "https://mise.jdx.dev",
+  "repository": "https://github.com/jdx/mise",
+  "description": "Command-line tool that installs and switches versions of Node.js, Python, PHP and other runtimes per project and also manages environment variables and tasks.",
+  "kind": "software",
+  "section": "runtime-managers",
+  "tags": [
+    "version-manager",
+    "nodejs",
+    "php",
+    "cli"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

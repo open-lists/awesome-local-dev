@@ -1,0 +1,18 @@
+{
+  "name": "Local",
+  "url": "https://localwp.com",
+  "description": "Desktop app for building WordPress sites on your own machine, with one-click site creation, per-site PHP and web server settings and shareable live links.",
+  "kind": "software",
+  "section": "desktop-stacks",
+  "tags": [
+    "local-development",
+    "wordpress",
+    "php"
+  ],
+  "license": "proprietary",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ]
+}

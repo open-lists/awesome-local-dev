@@ -1,0 +1,19 @@
+{
+  "name": "ngrok",
+  "url": "https://ngrok.com",
+  "description": "Hosted tunneling service with a command-line agent that exposes a local port on a public HTTPS address and lets you inspect and replay requests.",
+  "kind": "service",
+  "section": "tunnels",
+  "tags": [
+    "tunnel",
+    "tls",
+    "cli"
+  ],
+  "license": "proprietary",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

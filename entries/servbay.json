@@ -1,0 +1,18 @@
+{
+  "name": "ServBay",
+  "url": "https://www.servbay.com",
+  "description": "Local web development environment for macOS and Windows that manages PHP, Node.js, Python, databases, local domains and TLS certificates from one app.",
+  "kind": "software",
+  "section": "desktop-stacks",
+  "tags": [
+    "local-development",
+    "php",
+    "nodejs",
+    "tls"
+  ],
+  "license": "proprietary",
+  "platforms": [
+    "macos",
+    "windows"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "XAMPP",
+  "url": "https://www.apachefriends.org",
+  "repository": "https://github.com/ApacheFriends/xampp-build",
+  "description": "Apache distribution with MariaDB, PHP and Perl packaged as a single installer for Windows, Linux and macOS.",
+  "kind": "software",
+  "section": "desktop-stacks",
+  "tags": [
+    "local-development",
+    "php",
+    "mysql",
+    "apache"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Laragon",
+  "url": "https://laragon.org",
+  "description": "Windows development environment that bundles Apache, Nginx, PHP, MySQL, Node.js and other services and creates a virtual host for each project folder.",
+  "kind": "software",
+  "section": "desktop-stacks",
+  "tags": [
+    "local-development",
+    "php",
+    "mysql",
+    "windows"
+  ],
+  "license": "proprietary",
+  "platforms": [
+    "windows"
+  ]
+}

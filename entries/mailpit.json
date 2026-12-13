@@ -1,0 +1,20 @@
+{
+  "name": "Mailpit",
+  "url": "https://mailpit.axllent.org",
+  "repository": "https://github.com/axllent/mailpit",
+  "description": "Email testing tool that accepts mail over SMTP and shows it in a web interface with search, HTML compatibility checks and a REST API.",
+  "kind": "software",
+  "section": "mail-testing",
+  "tags": [
+    "email",
+    "smtp",
+    "testing"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "self-hosted"
+  ]
+}

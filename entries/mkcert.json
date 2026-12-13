@@ -1,0 +1,20 @@
+{
+  "name": "mkcert",
+  "url": "https://github.com/FiloSottile/mkcert",
+  "repository": "https://github.com/FiloSottile/mkcert",
+  "description": "Command-line tool that creates a local certificate authority, installs it into system and browser trust stores and issues certificates for local host names.",
+  "kind": "software",
+  "section": "https-certificates",
+  "tags": [
+    "tls",
+    "certificates",
+    "cli"
+  ],
+  "license": "BSD-3-Clause",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

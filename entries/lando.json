@@ -1,0 +1,22 @@
+{
+  "name": "Lando",
+  "url": "https://lando.dev",
+  "repository": "https://github.com/lando/lando",
+  "description": "Command-line tool that builds Docker-based development environments from a Landofile, with recipes for Drupal, WordPress, Laravel and other stacks.",
+  "kind": "software",
+  "section": "container-environments",
+  "tags": [
+    "local-development",
+    "docker",
+    "drupal",
+    "wordpress",
+    "cli"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

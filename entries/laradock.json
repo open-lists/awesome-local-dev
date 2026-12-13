@@ -1,0 +1,20 @@
+{
+  "name": "Laradock",
+  "url": "https://laradock.io",
+  "repository": "https://github.com/laradock/laradock",
+  "description": "Collection of Docker Compose services and images for PHP development, covering web servers, databases, caches, queues and search engines.",
+  "kind": "software",
+  "section": "container-environments",
+  "tags": [
+    "local-development",
+    "docker",
+    "php",
+    "laravel"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

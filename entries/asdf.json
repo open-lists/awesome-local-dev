@@ -1,0 +1,18 @@
+{
+  "name": "asdf",
+  "url": "https://asdf-vm.com",
+  "repository": "https://github.com/asdf-vm/asdf",
+  "description": "Version manager that handles many language runtimes through plugins and pins versions per project in a .tool-versions file.",
+  "kind": "software",
+  "section": "runtime-managers",
+  "tags": [
+    "version-manager",
+    "cli"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

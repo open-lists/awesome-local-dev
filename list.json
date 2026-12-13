@@ -1,0 +1,39 @@
+{
+  "title": "Awesome Local Dev",
+  "tagline": "Local web development environments, MAMP and XAMPP alternatives and the tools that run next to them.",
+  "scope": "Software that runs a web stack on a developer machine: desktop bundles of web server, PHP and database, container-based environments, and companion tools for local HTTPS, mail catching, tunnels and runtime version management. Open-source and commercial products are both welcome. Out of scope: hosting and staging platforms, general-purpose container runtimes, IDEs and editors.",
+  "requiresOpenSource": false,
+  "catalogCategory": "cat_development",
+  "sections": [
+    {
+      "id": "desktop-stacks",
+      "title": "Desktop stacks",
+      "description": "Apps and installers that run a web server, PHP and a database directly on the machine."
+    },
+    {
+      "id": "container-environments",
+      "title": "Container-based environments",
+      "description": "Tools that build per-project environments on Docker."
+    },
+    {
+      "id": "https-certificates",
+      "title": "Local HTTPS",
+      "description": "Tools that issue certificates trusted on the local machine."
+    },
+    {
+      "id": "mail-testing",
+      "title": "Mail catching",
+      "description": "Fake SMTP servers that keep outgoing mail on the machine and show it in a browser."
+    },
+    {
+      "id": "tunnels",
+      "title": "Tunnels",
+      "description": "Ways to reach a local site from the public internet."
+    },
+    {
+      "id": "runtime-managers",
+      "title": "Runtime version managers",
+      "description": "Tools that install and switch versions of language runtimes per project."
+    }
+  ]
+}

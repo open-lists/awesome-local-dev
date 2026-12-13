@@ -1,0 +1,17 @@
+{
+  "name": "WampServer",
+  "url": "https://sourceforge.net/projects/wampserver/",
+  "description": "Windows stack of Apache, PHP and MySQL or MariaDB with a tray menu for switching versions and editing configuration.",
+  "kind": "software",
+  "section": "desktop-stacks",
+  "tags": [
+    "local-development",
+    "php",
+    "mysql",
+    "apache",
+    "windows"
+  ],
+  "platforms": [
+    "windows"
+  ]
+}

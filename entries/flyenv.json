@@ -1,0 +1,20 @@
+{
+  "name": "FlyEnv",
+  "url": "https://flyenv.com",
+  "repository": "https://github.com/xpf0000/FlyEnv",
+  "description": "Desktop app that installs and runs several versions of PHP, Node.js, web servers and databases side by side without containers.",
+  "kind": "software",
+  "section": "desktop-stacks",
+  "tags": [
+    "local-development",
+    "php",
+    "nodejs",
+    "version-manager"
+  ],
+  "license": "BSD-3-Clause",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

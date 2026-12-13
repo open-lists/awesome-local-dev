@@ -1,0 +1,21 @@
+{
+  "name": "NKS WebDev Console",
+  "url": "https://nks-hub.cz/reference/repo-webdev-console",
+  "repository": "https://github.com/nks-hub/webdev-console",
+  "description": "Local web development environment for Windows, macOS and Linux that manages Apache, PHP, MySQL or MariaDB, TLS certificates, Redis and Cloudflare Tunnel.",
+  "kind": "software",
+  "section": "desktop-stacks",
+  "tags": [
+    "local-development",
+    "php",
+    "mysql",
+    "apache",
+    "cloudflare"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}
