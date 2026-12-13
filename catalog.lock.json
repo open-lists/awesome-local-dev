@@ -1,1 +1,86 @@
-{}
+{
+  "asdf": {
+    "id": 16,
+    "url": "https://katalog.nks-hub.cz/en/entries/asdf"
+  },
+  "caddy": {
+    "id": 17,
+    "url": "https://katalog.nks-hub.cz/en/entries/caddy"
+  },
+  "cloudflared": {
+    "id": 18,
+    "url": "https://katalog.nks-hub.cz/en/entries/cloudflared"
+  },
+  "ddev": {
+    "id": 19,
+    "url": "https://katalog.nks-hub.cz/en/entries/ddev"
+  },
+  "devkinsta": {
+    "id": 20,
+    "url": "https://katalog.nks-hub.cz/en/entries/devkinsta"
+  },
+  "flyenv": {
+    "id": 21,
+    "url": "https://katalog.nks-hub.cz/en/entries/flyenv"
+  },
+  "lando": {
+    "id": 22,
+    "url": "https://katalog.nks-hub.cz/en/entries/lando"
+  },
+  "laradock": {
+    "id": 23,
+    "url": "https://katalog.nks-hub.cz/en/entries/laradock"
+  },
+  "laragon": {
+    "id": 24,
+    "url": "https://katalog.nks-hub.cz/en/entries/laragon"
+  },
+  "laravel-herd": {
+    "id": 25,
+    "url": "https://katalog.nks-hub.cz/en/entries/laravel-herd"
+  },
+  "local": {
+    "id": 26,
+    "url": "https://katalog.nks-hub.cz/en/entries/local"
+  },
+  "mailpit": {
+    "id": 27,
+    "url": "https://katalog.nks-hub.cz/en/entries/mailpit"
+  },
+  "mamp": {
+    "id": 28,
+    "url": "https://katalog.nks-hub.cz/en/entries/mamp"
+  },
+  "mise": {
+    "id": 29,
+    "url": "https://katalog.nks-hub.cz/en/entries/mise"
+  },
+  "mkcert": {
+    "id": 30,
+    "url": "https://katalog.nks-hub.cz/en/entries/mkcert"
+  },
+  "ngrok": {
+    "id": 31,
+    "url": "https://katalog.nks-hub.cz/en/entries/ngrok"
+  },
+  "nks-webdev-console": {
+    "id": 8,
+    "url": null
+  },
+  "servbay": {
+    "id": 32,
+    "url": "https://katalog.nks-hub.cz/en/entries/servbay"
+  },
+  "smtp4dev": {
+    "id": 33,
+    "url": "https://katalog.nks-hub.cz/en/entries/smtp4dev"
+  },
+  "wampserver": {
+    "id": 34,
+    "url": "https://katalog.nks-hub.cz/en/entries/wampserver"
+  },
+  "xampp": {
+    "id": 35,
+    "url": "https://katalog.nks-hub.cz/en/entries/xampp"
+  }
+}
