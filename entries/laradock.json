@@ -6,10 +6,11 @@
   "kind": "software",
   "section": "container-environments",
   "tags": [
-    "local-development",
     "docker",
     "php",
-    "laravel"
+    "laravel",
+    "nginx",
+    "mysql"
   ],
   "license": "MIT",
   "platforms": [

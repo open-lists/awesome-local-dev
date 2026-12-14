@@ -7,7 +7,8 @@
   "section": "runtime-managers",
   "tags": [
     "version-manager",
-    "cli"
+    "nodejs",
+    "python"
   ],
   "license": "MIT",
   "platforms": [

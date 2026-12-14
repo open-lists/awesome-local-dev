@@ -8,7 +8,7 @@
   "tags": [
     "tunnel",
     "cloudflare",
-    "cli"
+    "proxy"
   ],
   "license": "Apache-2.0",
   "platforms": [

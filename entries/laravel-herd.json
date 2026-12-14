@@ -5,10 +5,10 @@
   "kind": "software",
   "section": "desktop-stacks",
   "tags": [
-    "local-development",
     "php",
     "laravel",
-    "nginx"
+    "nginx",
+    "nodejs"
   ],
   "license": "proprietary",
   "platforms": [

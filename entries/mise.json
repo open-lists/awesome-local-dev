@@ -8,8 +8,8 @@
   "tags": [
     "version-manager",
     "nodejs",
-    "php",
-    "cli"
+    "python",
+    "php"
   ],
   "license": "MIT",
   "platforms": [

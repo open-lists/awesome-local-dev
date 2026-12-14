@@ -6,8 +6,9 @@
   "section": "tunnels",
   "tags": [
     "tunnel",
+    "http",
     "tls",
-    "cli"
+    "debugging"
   ],
   "license": "proprietary",
   "platforms": [

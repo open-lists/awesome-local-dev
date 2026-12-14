@@ -5,12 +5,11 @@
   "kind": "software",
   "section": "desktop-stacks",
   "tags": [
-    "local-development",
     "php",
     "mysql",
-    "apache",
-    "windows"
+    "apache"
   ],
+  "license": "GPL-2.0",
   "platforms": [
     "windows"
   ]

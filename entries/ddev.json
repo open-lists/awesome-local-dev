@@ -6,10 +6,11 @@
   "kind": "software",
   "section": "container-environments",
   "tags": [
-    "local-development",
     "docker",
     "php",
-    "cli"
+    "nodejs",
+    "drupal",
+    "wordpress"
   ],
   "license": "Apache-2.0",
   "platforms": [

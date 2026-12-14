@@ -6,16 +6,18 @@
   "kind": "software",
   "section": "desktop-stacks",
   "tags": [
-    "local-development",
     "php",
-    "mysql",
     "apache",
-    "cloudflare"
+    "mysql",
+    "tls",
+    "mcp",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [
     "windows",
     "macos",
-    "linux"
+    "linux",
+    "cli"
   ]
 }

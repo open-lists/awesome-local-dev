@@ -6,11 +6,12 @@
   "kind": "software",
   "section": "container-environments",
   "tags": [
-    "local-development",
     "docker",
+    "php",
+    "nodejs",
     "drupal",
     "wordpress",
-    "cli"
+    "laravel"
   ],
   "license": "MIT",
   "platforms": [

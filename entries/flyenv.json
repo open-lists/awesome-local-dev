@@ -6,10 +6,12 @@
   "kind": "software",
   "section": "desktop-stacks",
   "tags": [
-    "local-development",
     "php",
     "nodejs",
-    "version-manager"
+    "mysql",
+    "nginx",
+    "version-manager",
+    "mcp"
   ],
   "license": "BSD-3-Clause",
   "platforms": [

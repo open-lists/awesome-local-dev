@@ -5,8 +5,8 @@
   "kind": "software",
   "section": "desktop-stacks",
   "tags": [
-    "local-development",
     "wordpress",
+    "php",
     "docker"
   ],
   "license": "proprietary",

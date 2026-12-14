@@ -5,10 +5,11 @@
   "kind": "software",
   "section": "desktop-stacks",
   "tags": [
-    "local-development",
     "php",
     "mysql",
-    "windows"
+    "apache",
+    "nginx",
+    "nodejs"
   ],
   "license": "proprietary",
   "platforms": [

@@ -5,9 +5,11 @@
   "kind": "software",
   "section": "desktop-stacks",
   "tags": [
-    "local-development",
     "wordpress",
-    "php"
+    "php",
+    "nginx",
+    "apache",
+    "mysql"
   ],
   "license": "proprietary",
   "platforms": [

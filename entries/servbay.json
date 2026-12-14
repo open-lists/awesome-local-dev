@@ -5,10 +5,12 @@
   "kind": "software",
   "section": "desktop-stacks",
   "tags": [
-    "local-development",
     "php",
     "nodejs",
-    "tls"
+    "python",
+    "mysql",
+    "tls",
+    "mcp"
   ],
   "license": "proprietary",
   "platforms": [

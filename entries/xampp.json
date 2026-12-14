@@ -6,7 +6,6 @@
   "kind": "software",
   "section": "desktop-stacks",
   "tags": [
-    "local-development",
     "php",
     "mysql",
     "apache"
