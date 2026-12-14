@@ -5,6 +5,9 @@
   "description": "Docker-based local environments for PHP, Node.js and Python projects, configured per project and started with a single command.",
   "kind": "software",
   "section": "container-environments",
+  "alsoIn": [
+    "cat_development_local"
+  ],
   "tags": [
     "docker",
     "php",

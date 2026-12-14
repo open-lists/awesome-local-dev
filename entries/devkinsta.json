@@ -4,6 +4,9 @@
   "description": "Docker-based desktop app from Kinsta for creating local WordPress sites, with a database manager, an email inbox and optional push to Kinsta hosting.",
   "kind": "software",
   "section": "desktop-stacks",
+  "alsoIn": [
+    "cat_development_containers"
+  ],
   "tags": [
     "wordpress",
     "php",

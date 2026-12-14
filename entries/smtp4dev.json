@@ -5,6 +5,9 @@
   "description": "Fake SMTP server for development that stores received messages and displays them in a web interface, with IMAP access and Docker images.",
   "kind": "software",
   "section": "mail-testing",
+  "alsoIn": [
+    "cat_development_local"
+  ],
   "tags": [
     "email",
     "smtp",

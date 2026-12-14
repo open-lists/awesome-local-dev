@@ -5,6 +5,9 @@
   "description": "Command-line tool that builds Docker-based development environments from a Landofile, with recipes for Drupal, WordPress, Laravel and other stacks.",
   "kind": "software",
   "section": "container-environments",
+  "alsoIn": [
+    "cat_development_local"
+  ],
   "tags": [
     "docker",
     "php",

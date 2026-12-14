@@ -5,6 +5,9 @@
   "description": "Collection of Docker Compose services and images for PHP development, covering web servers, databases, caches, queues and search engines.",
   "kind": "software",
   "section": "container-environments",
+  "alsoIn": [
+    "cat_development_local"
+  ],
   "tags": [
     "docker",
     "php",

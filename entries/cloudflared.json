@@ -5,6 +5,9 @@
   "description": "Command-line client for Cloudflare Tunnel that publishes a local service on a public host name through an outbound connection, with no open ports.",
   "kind": "software",
   "section": "tunnels",
+  "alsoIn": [
+    "cat_development_local"
+  ],
   "tags": [
     "tunnel",
     "cloudflare",
