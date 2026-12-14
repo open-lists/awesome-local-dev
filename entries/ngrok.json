@@ -8,7 +8,8 @@
     "tunnel",
     "http",
     "tls",
-    "debugging"
+    "debugging",
+    "mcp"
   ],
   "license": "proprietary",
   "platforms": [
@@ -16,5 +17,6 @@
     "macos",
     "linux",
     "cli"
-  ]
+  ],
+  "mcpEndpoint": "https://mcp.ngrok.com/mcp"
 }
