@@ -5,6 +5,9 @@
   "description": "Email testing tool that accepts mail over SMTP and shows it in a web interface with search, HTML compatibility checks and a REST API.",
   "kind": "software",
   "section": "mail-testing",
+  "alsoIn": [
+    "cat_development_local"
+  ],
   "tags": [
     "email",
     "smtp",
