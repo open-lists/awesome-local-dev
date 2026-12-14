@@ -1,4 +1,4 @@
-# Awesome Local Dev
+# Awesome Local Dev [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Local web development environments, MAMP and XAMPP alternatives and the tools that run next to them.
 
@@ -14,8 +14,6 @@ Software that runs a web stack on a developer machine: desktop bundles of web se
 - [Mail catching](#mail-catching)
 - [Tunnels](#tunnels)
 - [Runtime version managers](#runtime-version-managers)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Desktop stacks
 
@@ -75,6 +73,4 @@ This README is generated after every merge, so changes made to it by hand are ov
 
 Every entry is also published in the [NKS Hub catalog](https://katalog.nks-hub.cz), and each project name above links to its catalog page.
 
-## License
-
-[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain. The icons in `icons/` belong to their projects; CC0 does not cover them.
+The list data is dedicated to the public domain under CC0 1.0. Icons and images belong to their projects; CC0 does not cover them.
