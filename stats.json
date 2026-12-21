@@ -1,54 +1,54 @@
 {
   "asdf": {
-    "stars": 25641,
+    "stars": 25664,
     "archived": false
   },
   "caddy": {
-    "stars": 80141,
+    "stars": 80300,
     "archived": false
   },
   "cloudflared": {
-    "stars": 17032,
+    "stars": 17061,
     "archived": false
   },
   "ddev": {
-    "stars": 3980,
+    "stars": 3993,
     "archived": false
   },
   "flyenv": {
-    "stars": 3418,
+    "stars": 3424,
     "archived": false
   },
   "lando": {
-    "stars": 4248,
+    "stars": 4249,
     "archived": false
   },
   "laradock": {
-    "stars": 12673,
+    "stars": 12671,
     "archived": false
   },
   "mailpit": {
-    "stars": 11197,
+    "stars": 11247,
     "archived": false
   },
   "mise": {
-    "stars": 37052,
+    "stars": 37258,
     "archived": false
   },
   "mkcert": {
-    "stars": 60082,
+    "stars": 60075,
     "archived": false
   },
   "nks-webdev-console": {
-    "stars": 3,
+    "stars": 4,
     "archived": false
   },
   "smtp4dev": {
-    "stars": 4049,
+    "stars": 4054,
     "archived": false
   },
   "xampp": {
-    "stars": 110,
+    "stars": 112,
     "archived": false
   }
 }
