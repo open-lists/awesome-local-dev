@@ -50,7 +50,7 @@ Tools that issue certificates trusted on the local machine.
 Fake SMTP servers that keep outgoing mail on the machine and show it in a browser.
 
 - [Mailpit](https://mailpit.axllent.org) - Email testing tool that accepts mail over SMTP and shows it in a web interface with search, HTML compatibility checks and a REST API. · [catalog](https://katalog.nks-hub.cz/en/entries/mailpit) · [web](https://mailpit.axllent.org) · [repo](https://github.com/axllent/mailpit) ![stars](https://img.shields.io/github/stars/axllent/mailpit?style=flat)
-- [smtp4dev](https://github.com/rnwood/smtp4dev) - Fake SMTP server for development that stores received messages and displays them in a web interface, with IMAP access and Docker images. · [catalog](https://katalog.nks-hub.cz/en/entries/smtp4dev) · [repo](https://github.com/rnwood/smtp4dev) ![stars](https://img.shields.io/github/stars/rnwood/smtp4dev?style=flat)
+- [smtp4dev](https://smtp4dev.github.io/) - Fake SMTP server for development that stores received messages and displays them in a web interface, with IMAP access and Docker images. · [catalog](https://katalog.nks-hub.cz/en/entries/smtp4dev) · [web](https://smtp4dev.github.io/) · [repo](https://github.com/smtp4dev/smtp4dev) ![stars](https://img.shields.io/github/stars/smtp4dev/smtp4dev?style=flat)
 
 ## Tunnels
 
