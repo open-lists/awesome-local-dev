@@ -1,14 +1,14 @@
 {
   "asdf": {
-    "stars": 25753,
+    "stars": 25755,
     "archived": false
   },
   "caddy": {
-    "stars": 80556,
+    "stars": 80562,
     "archived": false
   },
   "cloudflared": {
-    "stars": 17126,
+    "stars": 17128,
     "archived": false
   },
   "ddev": {
@@ -28,15 +28,15 @@
     "archived": false
   },
   "mailpit": {
-    "stars": 11308,
+    "stars": 11310,
     "archived": false
   },
   "mise": {
-    "stars": 37520,
+    "stars": 37530,
     "archived": false
   },
   "mkcert": {
-    "stars": 60090,
+    "stars": 60089,
     "archived": false
   },
   "nks-webdev-console": {
